@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TmpSectorEditor.Tests/TmpSectorEditor.Tests.csproj" />
+  <Project Path="TmpSectorEditor/TmpSectorEditor.csproj" />
+</Solution>

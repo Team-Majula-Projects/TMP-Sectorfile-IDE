@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/__pycache__/
+.vs/
+artifacts/
+dist/
+dist-pending/
+Backups/
+*.user
+*.log
+file-associations-backup-*.json

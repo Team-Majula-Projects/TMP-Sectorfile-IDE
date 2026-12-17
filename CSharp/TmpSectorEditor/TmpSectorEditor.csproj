@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>../../assets/tmp_icon.ico</ApplicationIcon>
+    <AssemblyName>TmpSectorEditor</AssemblyName>
+    <Version>1.0.0</Version>
+    <RootNamespace>TmpSectorEditor</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(PublishSingleFile)' != 'true'">
+    <Content Include="../../assets/tmp_icon.ico" Link="assets/tmp_icon.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Resources/*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../assets/tmp_icon.ico;Resources/*.json" LogicalName="TmpSectorEditor.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.14" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+  </ItemGroup>
+</Project>

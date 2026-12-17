@@ -1,0 +1,2726 @@
+{
+  "AIRPORT": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Elevation",
+        "Высота аэродрома",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "TransitionAltitude",
+        "Высота перехода",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Name",
+        "Название аэродрома",
+        "required; up to 50 characters",
+        "обязательно; до 50 символов"
+      ],
+      [
+        "[Hide]",
+        "[Скрытие]",
+        "optional: 1 = Hide, 2 = Show",
+        "необязательно: 1 = скрыть, 2 = показать"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 Airport, 1 Helipad, 2 Military, 3 Private, 4 Uncontrolled",
+        "0 аэродром, 1 вертодром, 2 военный, 3 частный, 4 неконтролируемый"
+      ]
+    ],
+    "format": "ICAO;Elevation;TransitionAltitude;Latitude;Longitude;Name;[Hide];[Type];",
+    "example": "XXXX;0;0;N055.00.00.000;E037.00.00.000;Airport name;2;0;"
+  },
+  "FIXES": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Type",
+        "Тип",
+        "0 Enroute, 1 Terminal, 2 Both, 3 Hidden",
+        "0 маршрутная, 1 аэродромная, 2 оба, 3 скрытая"
+      ],
+      [
+        "Boundary",
+        "Граница",
+        "0 Off, 1 On",
+        "0 выкл., 1 вкл."
+      ],
+      [
+        "[Hold]",
+        "[Ожидание]",
+        "optional holding name",
+        "необязательное название зоны ожидания"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;Type;Boundary;[Hold];",
+    "example": "FIX01;N055.00.00.000;E037.00.00.000;0;0;"
+  },
+  "NDB": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "frequency in kHz",
+        "частота в кГц"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Visibility]",
+        "[Видимость]",
+        "0 Show, 1 Hide",
+        "0 показать, 1 скрыть"
+      ]
+    ],
+    "format": "ID;Frequency;Latitude;Longitude;[Visibility];",
+    "example": "NDB;351.000;N055.00.00.000;E037.00.00.000;0;"
+  },
+  "VOR": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "published VOR frequency",
+        "опубликованная частота VOR"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Visibility]",
+        "[Видимость]",
+        "0 Show, 1 Hide",
+        "0 показать, 1 скрыть"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 VOR, 1 VORDME, 2 VORTACAN, 3 TACAN, 4 DME",
+        "0 VOR, 1 VORDME, 2 VORTACAN, 3 TACAN, 4 DME"
+      ],
+      [
+        "[TACAN]",
+        "[TACAN]",
+        "optional channel",
+        "необязательный канал"
+      ],
+      [
+        "[Hold]",
+        "[Ожидание]",
+        "optional holding name",
+        "название зоны ожидания"
+      ]
+    ],
+    "format": "ID;Frequency;Latitude;Longitude;[Visibility];[Type];[TACAN];[Hold];",
+    "example": "VOR;113.800;N055.00.00.000;E037.00.00.000;0;0;;"
+  },
+  "GATES": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "L Light, M Medium, H Heavy, S Super, G General aviation",
+        "L лёгкий, M средний, H тяжёлый, S сверхтяжёлый, G общая авиация"
+      ],
+      [
+        "[Slots]",
+        "[Фильтры]",
+        "Space-separated filters: t_A320 t_B738 (aircraft type/prefix), c_OAL (callsign prefix), d_LGAV (departure ICAO), w_ (allow cargo). OR within a type; AND between types. Cargo (RMK contains CARGO) requires w_.",
+        "Фильтры через пробел: t_A320 t_B738 — тип/префикс ВС; c_OAL — префикс позывного; d_LGAV — ICAO вылета; w_ — разрешить грузовые. Внутри одного типа — ИЛИ, между типами — И. При CARGO в RMK грузовой рейс допускается только при наличии w_."
+      ]
+    ],
+    "format": "ID;ICAO;Latitude;Longitude;[Type];[Slots];",
+    "example": "A30;LGAV;N037.55.51.292;E023.56.40.780;M;t_B73 t_A319 t_A32 c_OAL c_DNO c_HEQ c_GSU;\nF02;LGAV;N037.55.28.816;E023.56.18.296;M;w_;"
+  },
+  "TAXIWAY": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "ID;ICAO;Latitude;Longitude;",
+    "example": "A;XXXX;N055.00.00.000;E037.00.00.000;"
+  },
+  "ELEVATION": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Elevation",
+        "Высота",
+        "terrain elevation in feet",
+        "высота рельефа в футах"
+      ],
+      [
+        "Text",
+        "Текст",
+        "display text",
+        "отображаемый текст"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;Elevation;Text;",
+    "example": "AREA;55.000000;37.000000;1000;1000ft;"
+  },
+  "VFRFIX": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Altitude",
+        "Высота",
+        "feet or altitude range",
+        "футы или диапазон высот"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 Mandatory, 1 VFR, 2 Heli, 3 Area",
+        "0 обязательная, 1 VFR, 2 вертолётная, 3 зона"
+      ]
+    ],
+    "format": "ID;Altitude;Latitude;Longitude;[Type];",
+    "example": "POINT;2500-4000;N055.00.00.000;E037.00.00.000;1;"
+  },
+  "RUNWAY": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Runway1",
+        "ВПП 1",
+        "primary runway number",
+        "номер основной ВПП"
+      ],
+      [
+        "Runway2",
+        "ВПП 2",
+        "opposite runway number",
+        "номер обратной ВПП"
+      ],
+      [
+        "Elevation1",
+        "Высота 1",
+        "feet",
+        "футы"
+      ],
+      [
+        "Elevation2",
+        "Высота 2",
+        "feet",
+        "футы"
+      ],
+      [
+        "Track1",
+        "Курс 1",
+        "magnetic degrees",
+        "магнитные градусы"
+      ],
+      [
+        "Track2",
+        "Курс 2",
+        "magnetic degrees",
+        "магнитные градусы"
+      ],
+      [
+        "Latitude1",
+        "Широта 1",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота 1",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта 2",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота 2",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "ICAO;Runway1;Runway2;Elevation1;Elevation2;Track1;Track2;Latitude1;Longitude1;Latitude2;Longitude2;",
+    "example": "XXXX;09;27;0;0;090;270;N055.00.00.000;E037.00.00.000;N055.00.00.000;E037.01.00.000;"
+  },
+  "GEO": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "DEFINE": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "ID;Colour;",
+    "example": "MY_COLOUR;#808080;"
+  },
+  "ATC": {
+    "fields": [
+      [
+        "Position",
+        "Позиция",
+        "ICAO_SUFFIX callsign",
+        "позывной ICAO_SUFFIX"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "3 digits + 3 decimals",
+        "3 цифры + 3 после точки"
+      ],
+      [
+        "[Transfers]",
+        "[Передачи]",
+        "include callsigns, then -excluded callsigns",
+        "позывные, затем исключения с -"
+      ],
+      [
+        "[Profile]",
+        "[Профиль]",
+        ".cpr file path",
+        "путь к .cpr"
+      ],
+      [
+        "[ATIS]",
+        "[ATIS]",
+        ".atis file path",
+        "путь к .atis"
+      ],
+      [
+        "[BlockCPDLC]",
+        "[Блокировать CPDLC]",
+        "1 block, 0 allow",
+        "1 блокировать, 0 разрешить"
+      ],
+      [
+        "[LOA]",
+        "[LOA]",
+        ".loa file path",
+        "путь к .loa"
+      ],
+      [
+        "[DAtis]",
+        "[DAtis]",
+        "digital ATIS file path",
+        "путь к цифровому ATIS"
+      ]
+    ],
+    "format": "Position;Frequency;[Transfers];[Profile];[ATIS];[BlockCPDLC];[LOA];[DAtis];",
+    "example": "XXXX_TWR;118.000;;;;0;;"
+  },
+  "LOA": {
+    "fields": [
+      [
+        "NextATC",
+        "Следующая позиция",
+        "next ATC callsign",
+        "позывной следующей позиции"
+      ],
+      [
+        "Origin",
+        "Вылет",
+        "departure airport filter",
+        "фильтр аэродрома вылета"
+      ],
+      [
+        "Destination",
+        "Назначение",
+        "arrival airport filter",
+        "фильтр аэродрома прилёта"
+      ],
+      [
+        "Waypoint",
+        "Точка",
+        "waypoint identifiers",
+        "идентификаторы точек"
+      ],
+      [
+        "Altitude",
+        "Высота",
+        "transfer flight level",
+        "эшелон передачи"
+      ]
+    ],
+    "format": "NextATC;Origin;Destination;Waypoint;Altitude;",
+    "example": "XXXX_CTR;XXXX;YYYY;FIX01;110;"
+  },
+  "HOLDENR": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Info]",
+        "[Информация]",
+        "optional holding information",
+        "необязательная информация ожидания"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;[Info];",
+    "example": "HOLD;N055.00.00.000;E037.00.00.000;MHA FL100;"
+  },
+  "VFRROUTE": {
+    "fields": [
+      [
+        "Group",
+        "Группа",
+        "new group starts a separate route",
+        "новая группа начинает отдельный маршрут"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Reserved]",
+        "[Резерв]",
+        "reserved field",
+        "резервное поле"
+      ],
+      [
+        "[Military]",
+        "[Военный]",
+        "1 military, 0 civilian",
+        "1 военный, 0 гражданский"
+      ]
+    ],
+    "format": "Group;Latitude;Longitude;[Reserved];[Military];",
+    "example": "1;N055.00.00.000;E037.00.00.000;;0;"
+  },
+  "VFRRTEENR": {
+    "fields": [
+      [
+        "Route",
+        "Маршрут",
+        "route name",
+        "название маршрута"
+      ],
+      [
+        "Group",
+        "Группа",
+        "route group",
+        "группа маршрута"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "Route;Group;Latitude;Longitude;",
+    "example": "ROUTE;1;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.airspace": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.cpr": {
+    "fields": [
+      [
+        "Configuration file",
+        "Файл настроек",
+        "Aurora profile settings; only the reference syntax is defined in the sector manual",
+        "Настройки профиля Aurora; в руководстве задан только синтаксис ссылки"
+      ]
+    ],
+    "format": "[PROFILE]\nF;profile.cpr",
+    "example": ""
+  },
+  "ext:.prohibit": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.artcc": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.elev": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Elevation",
+        "Высота",
+        "terrain elevation in feet",
+        "высота рельефа в футах"
+      ],
+      [
+        "Text",
+        "Текст",
+        "display text",
+        "отображаемый текст"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;Elevation;Text;",
+    "example": "AREA;55.000000;37.000000;1000;1000ft;"
+  },
+  "ext:.apr": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.plf": {
+    "fields": [
+      [
+        "Activation",
+        "Активация",
+        "STATIC or ATC callsigns",
+        "STATIC или позывные диспетчеров"
+      ],
+      [
+        "FillColour",
+        "Заливка",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "StrokeWidth",
+        "Ширина обводки",
+        "non-negative width",
+        "неотрицательная ширина"
+      ],
+      [
+        "StrokeColour",
+        "Цвет обводки",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "[Opacity]",
+        "[Прозрачность]",
+        "0 default, 1 use alpha",
+        "0 стандартно, 1 использовать альфу"
+      ],
+      [
+        "[Filter]",
+        "[Фильтр]",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING"
+      ]
+    ],
+    "format": "Activation;FillColour;StrokeWidth;StrokeColour;[Opacity];[Filter];",
+    "example": "STATIC;#808080;1;#ffffff;0;APRON;"
+  },
+  "ext:.def": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "ID;Colour;",
+    "example": "MY_COLOUR;#808080;"
+  },
+  "ext:.hairspace": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.lairspace": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.vrt": {
+    "fields": [
+      [
+        "Group",
+        "Группа",
+        "new group starts a separate route",
+        "новая группа начинает отдельный маршрут"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Reserved]",
+        "[Резерв]",
+        "reserved field",
+        "резервное поле"
+      ],
+      [
+        "[Military]",
+        "[Военный]",
+        "1 military, 0 civilian",
+        "1 военный, 0 гражданский"
+      ]
+    ],
+    "format": "Group;Latitude;Longitude;[Reserved];[Military];",
+    "example": "1;N055.00.00.000;E037.00.00.000;;0;"
+  },
+  "ext:.vfi": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Altitude",
+        "Высота",
+        "feet or altitude range",
+        "футы или диапазон высот"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 Mandatory, 1 VFR, 2 Heli, 3 Area",
+        "0 обязательная, 1 VFR, 2 вертолётная, 3 зона"
+      ]
+    ],
+    "format": "ID;Altitude;Latitude;Longitude;[Type];",
+    "example": "POINT;2500-4000;N055.00.00.000;E037.00.00.000;1;"
+  },
+  "ext:.mva": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.bld": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.tfl": {
+    "fields": [
+      [
+        "Activation",
+        "Активация",
+        "STATIC or ATC callsigns",
+        "STATIC или позывные диспетчеров"
+      ],
+      [
+        "FillColour",
+        "Заливка",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "StrokeWidth",
+        "Ширина обводки",
+        "non-negative width",
+        "неотрицательная ширина"
+      ],
+      [
+        "StrokeColour",
+        "Цвет обводки",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "[Opacity]",
+        "[Прозрачность]",
+        "0 default, 1 use alpha",
+        "0 стандартно, 1 использовать альфу"
+      ],
+      [
+        "[Filter]",
+        "[Фильтр]",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING"
+      ]
+    ],
+    "format": "Activation;FillColour;StrokeWidth;StrokeColour;[Opacity];[Filter];",
+    "example": "STATIC;#808080;1;#ffffff;0;APRON;"
+  },
+  "ext:.prohibited": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.fcl": {
+    "fields": [
+      [
+        "Activation",
+        "Активация",
+        "STATIC or space-separated IVAO ATC positions",
+        "STATIC или позиции IVAO ATC через пробел"
+      ],
+      [
+        "FillColour",
+        "Заливка",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "StrokeWidth",
+        "Ширина обводки",
+        "non-negative width",
+        "неотрицательная ширина"
+      ],
+      [
+        "StrokeColour",
+        "Цвет обводки",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "[Opacity]",
+        "[Прозрачность]",
+        "0 default, 1 translucent fill",
+        "0 стандартная заливка, 1 полупрозрачная"
+      ],
+      [
+        "[Filter]",
+        "[Фильтр]",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING"
+      ]
+    ],
+    "format": "Activation;FillColour;StrokeWidth;StrokeColour;[Opacity];[Filter];",
+    "example": "TEST_APP TEST_DEP;#406080;1;#7090A0;1;"
+  },
+  "ext:.restrict": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.txc": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.hold": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Info]",
+        "[Информация]",
+        "optional holding information",
+        "необязательная информация ожидания"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;[Info];",
+    "example": "HOLD;N055.00.00.000;E037.00.00.000;MHA FL100;"
+  },
+  "ext:.atc": {
+    "fields": [
+      [
+        "Position",
+        "Позиция",
+        "ICAO_SUFFIX callsign",
+        "позывной ICAO_SUFFIX"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "3 digits + 3 decimals",
+        "3 цифры + 3 после точки"
+      ],
+      [
+        "[Transfers]",
+        "[Передачи]",
+        "include callsigns, then -excluded callsigns",
+        "позывные, затем исключения с -"
+      ],
+      [
+        "[Profile]",
+        "[Профиль]",
+        ".cpr file path",
+        "путь к .cpr"
+      ],
+      [
+        "[ATIS]",
+        "[ATIS]",
+        ".atis file path",
+        "путь к .atis"
+      ],
+      [
+        "[BlockCPDLC]",
+        "[Блокировать CPDLC]",
+        "1 block, 0 allow",
+        "1 блокировать, 0 разрешить"
+      ],
+      [
+        "[LOA]",
+        "[LOA]",
+        ".loa file path",
+        "путь к .loa"
+      ],
+      [
+        "[DAtis]",
+        "[DAtis]",
+        "digital ATIS file path",
+        "путь к цифровому ATIS"
+      ]
+    ],
+    "format": "Position;Frequency;[Transfers];[Profile];[ATIS];[BlockCPDLC];[LOA];[DAtis];",
+    "example": "XXXX_TWR;118.000;;;;0;;"
+  },
+  "ext:.atis": {
+    "fields": [
+      [
+        "Configuration file",
+        "Файл настроек",
+        "ATIS structure is authored with the IVAO ATIS creator; no row schema is defined in the sector manual",
+        "Структура ATIS создаётся инструментом IVAO; построчный формат в руководстве сектора не задан"
+      ]
+    ],
+    "format": "[ATIS]\nF;airport.atis",
+    "example": ""
+  },
+  "ext:.clr": {
+    "fields": [
+      [
+        "Colour",
+        "Цвет",
+        "colour name, Delphi $BBGGRR, or HEX",
+        "имя цвета, Delphi $BBGGRR или HEX"
+      ]
+    ],
+    "format": "SETTING=Colour",
+    "example": "AIRCRAFT=clWhite"
+  },
+  "ext:.sym": {
+    "fields": [
+      [
+        "Configuration file",
+        "Файл настроек",
+        "Symbols are exported by the symbol matrix tool; reference this file from SYMBOLS",
+        "Символы экспортируются инструментом матрицы; подключите файл в SYMBOLS"
+      ]
+    ],
+    "format": "[SYMBOLS]\nF;symbols.sym",
+    "example": ""
+  },
+  "ext:.awl": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.stp": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.rw": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Runway1",
+        "ВПП 1",
+        "primary runway number",
+        "номер основной ВПП"
+      ],
+      [
+        "Runway2",
+        "ВПП 2",
+        "opposite runway number",
+        "номер обратной ВПП"
+      ],
+      [
+        "Elevation1",
+        "Высота 1",
+        "feet",
+        "футы"
+      ],
+      [
+        "Elevation2",
+        "Высота 2",
+        "feet",
+        "футы"
+      ],
+      [
+        "Track1",
+        "Курс 1",
+        "magnetic degrees",
+        "магнитные градусы"
+      ],
+      [
+        "Track2",
+        "Курс 2",
+        "magnetic degrees",
+        "магнитные градусы"
+      ],
+      [
+        "Latitude1",
+        "Широта 1",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота 1",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта 2",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота 2",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "ICAO;Runway1;Runway2;Elevation1;Elevation2;Track1;Track2;Latitude1;Longitude1;Latitude2;Longitude2;",
+    "example": "XXXX;09;27;0;0;090;270;N055.00.00.000;E037.00.00.000;N055.00.00.000;E037.01.00.000;"
+  },
+  "ext:.lartcc": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.apt": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Elevation",
+        "Высота аэродрома",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "TransitionAltitude",
+        "Высота перехода",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Name",
+        "Название аэродрома",
+        "required; up to 50 characters",
+        "обязательно; до 50 символов"
+      ],
+      [
+        "[Hide]",
+        "[Скрытие]",
+        "optional: 1 = Hide, 2 = Show",
+        "необязательно: 1 = скрыть, 2 = показать"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 Airport, 1 Helipad, 2 Military, 3 Private, 4 Uncontrolled",
+        "0 аэродром, 1 вертодром, 2 военный, 3 частный, 4 неконтролируемый"
+      ]
+    ],
+    "format": "ICAO;Elevation;TransitionAltitude;Latitude;Longitude;Name;[Hide];[Type];",
+    "example": "XXXX;0;0;N055.00.00.000;E037.00.00.000;Airport name;2;0;"
+  },
+  "ext:.fix": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Type",
+        "Тип",
+        "0 Enroute, 1 Terminal, 2 Both, 3 Hidden",
+        "0 маршрутная, 1 аэродромная, 2 оба, 3 скрытая"
+      ],
+      [
+        "Boundary",
+        "Граница",
+        "0 Off, 1 On",
+        "0 выкл., 1 вкл."
+      ],
+      [
+        "[Hold]",
+        "[Ожидание]",
+        "optional holding name",
+        "необязательное название зоны ожидания"
+      ]
+    ],
+    "format": "ID;Latitude;Longitude;Type;Boundary;[Hold];",
+    "example": "FIX01;N055.00.00.000;E037.00.00.000;0;0;"
+  },
+  "ext:.awh": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.rwy": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.lairway": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.fir": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.pier": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.gts": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "L Light, M Medium, H Heavy, S Super, G General aviation",
+        "L лёгкий, M средний, H тяжёлый, S сверхтяжёлый, G общая авиация"
+      ],
+      [
+        "[Slots]",
+        "[Фильтры]",
+        "Space-separated filters: t_A320 t_B738 (aircraft type/prefix), c_OAL (callsign prefix), d_LGAV (departure ICAO), w_ (allow cargo). OR within a type; AND between types. Cargo (RMK contains CARGO) requires w_.",
+        "Фильтры через пробел: t_A320 t_B738 — тип/префикс ВС; c_OAL — префикс позывного; d_LGAV — ICAO вылета; w_ — разрешить грузовые. Внутри одного типа — ИЛИ, между типами — И. При CARGO в RMK грузовой рейс допускается только при наличии w_."
+      ]
+    ],
+    "format": "ID;ICAO;Latitude;Longitude;[Type];[Slots];",
+    "example": "A30;LGAV;N037.55.51.292;E023.56.40.780;M;t_B73 t_A319 t_A32 c_OAL c_DNO c_HEQ c_GSU;\nF02;LGAV;N037.55.28.816;E023.56.18.296;M;w_;"
+  },
+  "ext:.txi": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "ID;ICAO;Latitude;Longitude;",
+    "example": "A;XXXX;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.loa": {
+    "fields": [
+      [
+        "NextATC",
+        "Следующая позиция",
+        "next ATC callsign",
+        "позывной следующей позиции"
+      ],
+      [
+        "Origin",
+        "Вылет",
+        "departure airport filter",
+        "фильтр аэродрома вылета"
+      ],
+      [
+        "Destination",
+        "Назначение",
+        "arrival airport filter",
+        "фильтр аэродрома прилёта"
+      ],
+      [
+        "Waypoint",
+        "Точка",
+        "waypoint identifiers",
+        "идентификаторы точек"
+      ],
+      [
+        "Altitude",
+        "Высота",
+        "transfer flight level",
+        "эшелон передачи"
+      ]
+    ],
+    "format": "NextATC;Origin;Destination;Waypoint;Altitude;",
+    "example": "XXXX_CTR;XXXX;YYYY;FIX01;110;"
+  },
+  "ext:.hartcc": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.ap": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Elevation",
+        "Высота аэродрома",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "TransitionAltitude",
+        "Высота перехода",
+        "feet; empty or 0 allowed",
+        "футы; допускается пустое поле или 0"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Name",
+        "Название аэродрома",
+        "required; up to 50 characters",
+        "обязательно; до 50 символов"
+      ],
+      [
+        "[Hide]",
+        "[Скрытие]",
+        "optional: 1 = Hide, 2 = Show",
+        "необязательно: 1 = скрыть, 2 = показать"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 Airport, 1 Helipad, 2 Military, 3 Private, 4 Uncontrolled",
+        "0 аэродром, 1 вертодром, 2 военный, 3 частный, 4 неконтролируемый"
+      ]
+    ],
+    "format": "ICAO;Elevation;TransitionAltitude;Latitude;Longitude;Name;[Hide];[Type];",
+    "example": "XXXX;0;0;N055.00.00.000;E037.00.00.000;Airport name;2;0;"
+  },
+  "ext:.txo": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.sid": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Runways",
+        "ВПП",
+        "runways separated by :",
+        "номера ВПП через :"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "SID: 0 SID, 1 transition; STAR: 0 STAR, 1 transition, 2 hold, 3 IAP, 4 FAP, 5 go-around",
+        "SID: 0 SID, 1 переход; STAR: 0 STAR, 1 переход, 2 ожидание, 3 IAP, 4 FAP, 5 уход"
+      ],
+      [
+        "[Transition]",
+        "[Переход]",
+        "navaid names",
+        "имена радиомаяков"
+      ],
+      [
+        "[RNAV]",
+        "[RNAV]",
+        "1 RNAV",
+        "1 RNAV"
+      ]
+    ],
+    "format": "ICAO;Runways;ID;Latitude;Longitude;[Type];[Transition];[RNAV];",
+    "example": "XXXX;09;PROC1;N055.00.00.000;E037.00.00.000;0;;1;"
+  },
+  "ext:.hairway": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "ext:.ndb": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "frequency in kHz",
+        "частота в кГц"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Visibility]",
+        "[Видимость]",
+        "0 Show, 1 Hide",
+        "0 показать, 1 скрыть"
+      ]
+    ],
+    "format": "ID;Frequency;Latitude;Longitude;[Visibility];",
+    "example": "NDB;351.000;N055.00.00.000;E037.00.00.000;0;"
+  },
+  "ext:.geo": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.danger": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "ext:.vor": {
+    "fields": [
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Frequency",
+        "Частота",
+        "published VOR frequency",
+        "опубликованная частота VOR"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Visibility]",
+        "[Видимость]",
+        "0 Show, 1 Hide",
+        "0 показать, 1 скрыть"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "0 VOR, 1 VORDME, 2 VORTACAN, 3 TACAN, 4 DME",
+        "0 VOR, 1 VORDME, 2 VORTACAN, 3 TACAN, 4 DME"
+      ],
+      [
+        "[TACAN]",
+        "[TACAN]",
+        "optional channel",
+        "необязательный канал"
+      ],
+      [
+        "[Hold]",
+        "[Ожидание]",
+        "optional holding name",
+        "название зоны ожидания"
+      ]
+    ],
+    "format": "ID;Frequency;Latitude;Longitude;[Visibility];[Type];[TACAN];[Hold];",
+    "example": "VOR;113.800;N055.00.00.000;E037.00.00.000;0;0;;"
+  },
+  "ext:.str": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Runways",
+        "ВПП",
+        "runways separated by :",
+        "номера ВПП через :"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "SID: 0 SID, 1 transition; STAR: 0 STAR, 1 transition, 2 hold, 3 IAP, 4 FAP, 5 go-around",
+        "SID: 0 SID, 1 переход; STAR: 0 STAR, 1 переход, 2 ожидание, 3 IAP, 4 FAP, 5 уход"
+      ],
+      [
+        "[Transition]",
+        "[Переход]",
+        "navaid names",
+        "имена радиомаяков"
+      ],
+      [
+        "[RNAV]",
+        "[RNAV]",
+        "1 RNAV",
+        "1 RNAV"
+      ]
+    ],
+    "format": "ICAO;Runways;ID;Latitude;Longitude;[Type];[Transition];[RNAV];",
+    "example": "XXXX;09;PROC1;N055.00.00.000;E037.00.00.000;0;;1;"
+  },
+  "ext:.restricted": {
+    "fields": [
+      [
+        "Latitude1",
+        "Широта начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude1",
+        "Долгота начала",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Latitude2",
+        "Широта конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude2",
+        "Долгота конца",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Colour",
+        "Цвет",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ]
+    ],
+    "format": "Latitude1;Longitude1;Latitude2;Longitude2;Colour;",
+    "example": "N055.00.00.000;E037.00.00.000;N055.01.00.000;E037.01.00.000;COAST;"
+  },
+  "REFERENCE": {
+    "fields": [
+      [
+        "File",
+        "Файл",
+        "relative file path; no trailing semicolon",
+        "относительный путь; без завершающей точки с запятой"
+      ]
+    ],
+    "format": "F;relative/path.ext",
+    "example": "F;relative/path.ext"
+  },
+  "POLYGON": {
+    "fields": [
+      [
+        "Activation",
+        "Активация",
+        "STATIC or ATC callsigns",
+        "STATIC или позывные диспетчеров"
+      ],
+      [
+        "FillColour",
+        "Заливка",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "StrokeWidth",
+        "Ширина обводки",
+        "non-negative width",
+        "неотрицательная ширина"
+      ],
+      [
+        "StrokeColour",
+        "Цвет обводки",
+        "HEX, %R:G:B, or a defined colour name",
+        "HEX, %R:G:B или имя цвета из DEFINE"
+      ],
+      [
+        "[Opacity]",
+        "[Прозрачность]",
+        "0 default, 1 use alpha",
+        "0 стандартно, 1 использовать альфу"
+      ],
+      [
+        "[Filter]",
+        "[Фильтр]",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING",
+        "COAST, RUNWAY, GATES, PIER, TAXIWAY, APRON, BUILDING"
+      ]
+    ],
+    "format": "Activation;FillColour;StrokeWidth;StrokeColour;[Opacity];[Filter];",
+    "example": "STATIC;#808080;1;#ffffff;0;APRON;"
+  },
+  "VERTEX": {
+    "fields": [
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "Latitude;Longitude;",
+    "example": "N055.00.00.000;E037.00.00.000;"
+  },
+  "TRACK": {
+    "fields": [
+      [
+        "T",
+        "T",
+        "T draws a track; L draws a label",
+        "T — линия, L — подпись"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "T;ID;Latitude;Longitude;",
+    "example": "T;AREA;N055.00.00.000;E037.00.00.000;"
+  },
+  "LABEL": {
+    "fields": [
+      [
+        "L",
+        "L",
+        "label, separate from the boundary",
+        "подпись отдельно от границы"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "FontSize",
+        "Размер шрифта",
+        "optional font size",
+        "необязательный размер шрифта"
+      ]
+    ],
+    "format": "L;ID;Latitude;Longitude;FontSize;",
+    "example": "L;AREA;N055.00.00.000;E037.00.00.000;12;"
+  },
+  "MVA_LABEL": {
+    "fields": [
+      [
+        "L",
+        "L",
+        "label, separate from the boundary",
+        "подпись отдельно от границы"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Text",
+        "Текст",
+        "display text",
+        "отображаемый текст"
+      ],
+      [
+        "FontSize",
+        "Размер шрифта",
+        "optional font size",
+        "необязательный размер шрифта"
+      ]
+    ],
+    "format": "L;ID;Latitude;Longitude;Text;FontSize;",
+    "example": "L;MVA;N055.00.00.000;E037.00.00.000;7500ft;12;"
+  },
+  "PROCEDURE": {
+    "fields": [
+      [
+        "ICAO",
+        "ICAO",
+        "4-character airport identifier",
+        "4-символьный код аэродрома"
+      ],
+      [
+        "Runways",
+        "ВПП",
+        "runways separated by :",
+        "номера ВПП через :"
+      ],
+      [
+        "ID",
+        "Название",
+        "identifier or group name",
+        "идентификатор или название группы"
+      ],
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Type]",
+        "[Тип]",
+        "SID: 0 SID, 1 transition; STAR: 0 STAR, 1 transition, 2 hold, 3 IAP, 4 FAP, 5 go-around",
+        "SID: 0 SID, 1 переход; STAR: 0 STAR, 1 переход, 2 ожидание, 3 IAP, 4 FAP, 5 уход"
+      ],
+      [
+        "[Transition]",
+        "[Переход]",
+        "navaid names",
+        "имена радиомаяков"
+      ],
+      [
+        "[RNAV]",
+        "[RNAV]",
+        "1 RNAV",
+        "1 RNAV"
+      ]
+    ],
+    "format": "ICAO;Runways;ID;Latitude;Longitude;[Type];[Transition];[RNAV];",
+    "example": "XXXX;09;PROC1;N055.00.00.000;E037.00.00.000;0;;1;"
+  },
+  "PROC_POINT": {
+    "fields": [
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ],
+      [
+        "[Info]",
+        "[Информация]",
+        "optional text; use <br> alone to start a new path",
+        "необязательный текст; отдельное значение <br> начинает новый путь"
+      ]
+    ],
+    "format": "Latitude;Longitude;[Info];",
+    "example": "N055.00.00.000;E037.00.00.000;"
+  },
+  "INFO0": {
+    "fields": [
+      [
+        "Latitude",
+        "Широта",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "N055.00.00.000"
+  },
+  "INFO1": {
+    "fields": [
+      [
+        "Longitude",
+        "Долгота",
+        "DMS, decimal degrees, or a reference point",
+        "DMS, десятичные градусы или опорная точка"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "E037.00.00.000"
+  },
+  "INFO2": {
+    "fields": [
+      [
+        "VerticalRatio",
+        "Вертикальный масштаб",
+        "normally 60",
+        "обычно 60"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "60"
+  },
+  "INFO3": {
+    "fields": [
+      [
+        "HorizontalRatio",
+        "Горизонтальный масштаб",
+        "vertical ratio × cos(latitude)",
+        "вертикальный масштаб × cos(широты)"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "34.4146"
+  },
+  "INFO4": {
+    "fields": [
+      [
+        "MagneticVariation",
+        "Магнитное склонение",
+        "east positive, west negative",
+        "восток положительный, запад отрицательный"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "0"
+  },
+  "INFO5": {
+    "fields": [
+      [
+        "Folders",
+        "Папки",
+        "Include search directories separated by ;",
+        "папки поиска в Include через ;"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "MYSECTOR;MYSECTOR/Airports"
+  },
+  "INFO6": {
+    "fields": [
+      [
+        "QDMVariation",
+        "Склонение QDM",
+        "optional magnetic variation",
+        "необязательное магнитное склонение"
+      ]
+    ],
+    "format": "Latitude\nLongitude\nVerticalRatio\nHorizontalRatio\nMagneticVariation\nFolders\n[QDMVariation]",
+    "example": "0"
+  }
+}

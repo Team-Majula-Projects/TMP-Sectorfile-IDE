@@ -1,0 +1,681 @@
+{
+  "source": "EPSG data distributed with OSGeo PROJ 9.5.1",
+  "sourceUrl": "https://github.com/OSGeo/PROJ/tree/9.5.1/data/sql",
+  "termsUrl": "https://epsg.org/terms-of-use.html",
+  "pzSourceUrl": "https://www.unoosa.org/documents/pdf/icg/2019/resources/PZ-90.11_v.1.2_04.11.2018.pdf",
+  "systems": [
+    {
+      "id": "WGS84",
+      "name": "WGS-84",
+      "epsg": 4326,
+      "region": "World",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257223563,
+      "mode": "identity",
+      "accuracyMeters": 0.0,
+      "bounds": [
+        -90.0,
+        90.0,
+        -180.0,
+        180.0
+      ]
+    },
+    {
+      "id": "PZ90.11",
+      "name": "PZ-90.11",
+      "epsg": 9475,
+      "region": "World",
+      "a": 6378136.0,
+      "inverseFlattening": 298.25784,
+      "mode": "legacy-pz90.11",
+      "accuracyMeters": null,
+      "bounds": [
+        -90.0,
+        90.0,
+        -180.0,
+        180.0
+      ],
+      "source": "Existing static WGS 84 (G1150) / GOST transformation; unchanged for compatibility"
+    },
+    {
+      "id": "PZ90.02",
+      "name": "PZ-90.02",
+      "epsg": 9474,
+      "region": "World",
+      "a": 6378136.0,
+      "inverseFlattening": 298.257839303,
+      "mode": "helmert",
+      "operation": 7961,
+      "operationName": "WGS 84 (G1150) to PZ-90.02 (1)",
+      "accuracyMeters": 0.17,
+      "coordinateFrame": true,
+      "inverse": true,
+      "translation": [
+        0.36,
+        -0.08,
+        -0.18
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -90.0,
+        90.0,
+        -180.0,
+        180.0
+      ],
+      "extent": "World"
+    },
+    {
+      "id": "SK42",
+      "name": "SK-42",
+      "epsg": 4284,
+      "region": "Russia",
+      "a": 6378245.0,
+      "inverseFlattening": 298.3,
+      "mode": "helmert",
+      "operation": 5044,
+      "operationName": "Pulkovo 1942 to WGS 84 (20)",
+      "accuracyMeters": 3.0,
+      "coordinateFrame": true,
+      "inverse": false,
+      "translation": [
+        23.57,
+        -140.95,
+        -79.8
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        -0.35,
+        -0.79
+      ],
+      "scalePpm": -0.22,
+      "bounds": [
+        41.19,
+        81.91,
+        19.58,
+        -168.97
+      ],
+      "extent": "Russia - onshore"
+    },
+    {
+      "id": "SK95",
+      "name": "SK-95",
+      "epsg": 4200,
+      "region": "Russia",
+      "a": 6378245.0,
+      "inverseFlattening": 298.3,
+      "mode": "helmert",
+      "operation": 5043,
+      "operationName": "Pulkovo 1995 to WGS 84 (2)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": true,
+      "inverse": false,
+      "translation": [
+        24.47,
+        -130.89,
+        -81.56
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        -0.13
+      ],
+      "scalePpm": -0.22,
+      "bounds": [
+        39.87,
+        85.19,
+        18.92,
+        -168.97
+      ],
+      "extent": "Russia"
+    },
+    {
+      "id": "WGS72",
+      "name": "WGS-72",
+      "epsg": 4322,
+      "region": "World",
+      "a": 6378135.0,
+      "inverseFlattening": 298.26,
+      "mode": "helmert",
+      "operation": 1237,
+      "operationName": "WGS 72 to WGS 84 (1)",
+      "accuracyMeters": 2.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        4.5
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.554
+      ],
+      "scalePpm": 0.2263,
+      "bounds": [
+        -90.0,
+        90.0,
+        -180.0,
+        180.0
+      ],
+      "extent": "World"
+    },
+    {
+      "id": "ETRS89",
+      "name": "ETRS89",
+      "epsg": 4258,
+      "region": "Europe",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 1149,
+      "operationName": "ETRS89 to WGS 84 (1)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        33.26,
+        84.73,
+        -16.1,
+        38.01
+      ],
+      "extent": "Europe - ETRF by country"
+    },
+    {
+      "id": "ED50",
+      "name": "ED50",
+      "epsg": 4230,
+      "region": "Western Europe",
+      "a": 6378388.0,
+      "inverseFlattening": 297.0,
+      "mode": "helmert",
+      "operation": 1133,
+      "operationName": "ED50 to WGS 84 (1)",
+      "accuracyMeters": 10.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        -87.0,
+        -98.0,
+        -121.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        34.88,
+        71.24,
+        -9.56,
+        31.59
+      ],
+      "extent": "Europe - west (DMA ED50 mean)"
+    },
+    {
+      "id": "NAD83",
+      "name": "NAD83",
+      "epsg": 4269,
+      "region": "North America",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 1188,
+      "operationName": "NAD83 to WGS 84 (1)",
+      "accuracyMeters": 4.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        23.81,
+        86.46,
+        -172.54,
+        -47.74
+      ],
+      "extent": "North America - Canada and USA (CONUS, Alaska mainland)"
+    },
+    {
+      "id": "NAD27-CONUS",
+      "name": "NAD27 (CONUS)",
+      "epsg": 4267,
+      "region": "Contiguous USA",
+      "a": 6378206.4,
+      "inverseFlattening": 294.9786982138982,
+      "mode": "helmert",
+      "operation": 1173,
+      "operationName": "NAD27 to WGS 84 (4)",
+      "accuracyMeters": 10.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        -8.0,
+        160.0,
+        176.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        24.41,
+        49.38,
+        -124.79,
+        -66.91
+      ],
+      "extent": "USA - CONUS - onshore"
+    },
+    {
+      "id": "OSGB36",
+      "name": "OSGB36",
+      "epsg": 4277,
+      "region": "Great Britain",
+      "a": 6377563.396,
+      "inverseFlattening": 299.3249646,
+      "mode": "helmert",
+      "operation": 1314,
+      "operationName": "OSGB36 to WGS 84 (6)",
+      "accuracyMeters": 2.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        446.448,
+        -125.157,
+        542.06
+      ],
+      "rotationArcSeconds": [
+        0.15,
+        0.247,
+        0.842
+      ],
+      "scalePpm": -20.489,
+      "bounds": [
+        49.79,
+        60.94,
+        -8.82,
+        1.92
+      ],
+      "extent": "UK - Great Britain onshore and nearshore; Isle of Man"
+    },
+    {
+      "id": "RGF93",
+      "name": "RGF93 v1",
+      "epsg": 4171,
+      "region": "France",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 1671,
+      "operationName": "RGF93 v1 to WGS 84 (1)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        41.15,
+        51.56,
+        -9.86,
+        10.38
+      ],
+      "extent": "France"
+    },
+    {
+      "id": "CH1903",
+      "name": "CH1903",
+      "epsg": 4149,
+      "region": "Switzerland",
+      "a": 6377397.155,
+      "inverseFlattening": 299.1528128,
+      "mode": "helmert",
+      "operation": 1766,
+      "operationName": "CH1903 to WGS 84 (2)",
+      "accuracyMeters": 1.5,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        674.374,
+        15.056,
+        405.346
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        45.82,
+        47.81,
+        5.96,
+        10.49
+      ],
+      "extent": "Europe - Liechtenstein and Switzerland"
+    },
+    {
+      "id": "AGD66",
+      "name": "AGD66",
+      "epsg": 4202,
+      "region": "Australia",
+      "a": 6378160.0,
+      "inverseFlattening": 298.25,
+      "mode": "helmert",
+      "operation": 1108,
+      "operationName": "AGD66 to WGS 84 (1)",
+      "accuracyMeters": 6.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        -133.0,
+        -48.0,
+        148.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -43.7,
+        -9.86,
+        112.85,
+        153.69
+      ],
+      "extent": "Australia - onshore"
+    },
+    {
+      "id": "AGD84",
+      "name": "AGD84",
+      "epsg": 4203,
+      "region": "Australia",
+      "a": 6378160.0,
+      "inverseFlattening": 298.25,
+      "mode": "helmert",
+      "operation": 1109,
+      "operationName": "AGD84 to WGS 84 (1)",
+      "accuracyMeters": 4.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        -134.0,
+        -48.0,
+        149.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -38.53,
+        -9.37,
+        109.23,
+        153.61
+      ],
+      "extent": "Australia - AGD84"
+    },
+    {
+      "id": "GDA94",
+      "name": "GDA94",
+      "epsg": 4283,
+      "region": "Australia",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 1150,
+      "operationName": "GDA94 to WGS 84 (1)",
+      "accuracyMeters": 3.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -60.55,
+        -8.47,
+        93.41,
+        173.34
+      ],
+      "extent": "Australia - GDA"
+    },
+    {
+      "id": "GDA2020",
+      "name": "GDA2020",
+      "epsg": 7844,
+      "region": "Australia",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 8450,
+      "operationName": "GDA2020 to WGS 84 (2)",
+      "accuracyMeters": 3.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -60.55,
+        -8.47,
+        93.41,
+        173.34
+      ],
+      "extent": "Australia - GDA"
+    },
+    {
+      "id": "NZGD49",
+      "name": "NZGD49",
+      "epsg": 4272,
+      "region": "New Zealand",
+      "a": 6378388.0,
+      "inverseFlattening": 297.0,
+      "mode": "helmert",
+      "operation": 1564,
+      "operationName": "NZGD49 to WGS 84 (2)",
+      "accuracyMeters": 4.0,
+      "coordinateFrame": true,
+      "inverse": false,
+      "translation": [
+        59.47,
+        -5.04,
+        187.44
+      ],
+      "rotationArcSeconds": [
+        -0.47,
+        0.1,
+        -1.024
+      ],
+      "scalePpm": -4.5993,
+      "bounds": [
+        -47.65,
+        -33.89,
+        165.87,
+        179.27
+      ],
+      "extent": "New Zealand - onshore and nearshore"
+    },
+    {
+      "id": "NZGD2000",
+      "name": "NZGD2000",
+      "epsg": 4167,
+      "region": "New Zealand",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 1565,
+      "operationName": "NZGD2000 to WGS 84 (1)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -55.95,
+        -25.88,
+        160.6,
+        -171.2
+      ],
+      "extent": "New Zealand"
+    },
+    {
+      "id": "TOKYO",
+      "name": "Tokyo",
+      "epsg": 4301,
+      "region": "Japan (main islands)",
+      "a": 6377397.155,
+      "inverseFlattening": 299.1528128,
+      "mode": "helmert",
+      "operation": 1231,
+      "operationName": "Tokyo to WGS 84 (2)",
+      "accuracyMeters": 13.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        -148.0,
+        507.0,
+        685.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        30.18,
+        45.54,
+        128.31,
+        145.87
+      ],
+      "extent": "Japan - onshore mainland and adjacent islands"
+    },
+    {
+      "id": "JGD2011",
+      "name": "JGD2011",
+      "epsg": 6668,
+      "region": "Japan",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 9936,
+      "operationName": "JGD2011 to WGS 84 (1)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        17.09,
+        46.05,
+        122.38,
+        157.65
+      ],
+      "extent": "Japan"
+    },
+    {
+      "id": "SIRGAS2000",
+      "name": "SIRGAS 2000",
+      "epsg": 4674,
+      "region": "Central and South America",
+      "a": 6378137.0,
+      "inverseFlattening": 298.257222101,
+      "mode": "helmert",
+      "operation": 15894,
+      "operationName": "SIRGAS 2000 to WGS 84 (1)",
+      "accuracyMeters": 1.0,
+      "coordinateFrame": false,
+      "inverse": false,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotationArcSeconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalePpm": 0.0,
+      "bounds": [
+        -59.87,
+        32.72,
+        -122.19,
+        -25.28
+      ],
+      "extent": "Latin America - SIRGAS 2000 by country"
+    }
+  ]
+}

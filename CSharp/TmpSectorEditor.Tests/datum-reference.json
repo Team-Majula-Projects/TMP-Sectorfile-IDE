@@ -1,0 +1,525 @@
+{
+  "source": "ProjNET 2.1.0, independent of TMP Sector Editor conversion code",
+  "fixtures": [
+    {
+      "id": "PZ90.02",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 0,
+      "result": [
+        37.50000447216537,
+        55.50000310233091
+      ],
+      "sourceWkt": "GEOGCS[\u0022PZ90.02\u0022,DATUM[\u0022PZ90.02\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378136,298.257839303],TOWGS84[-0.36,0.08,0.18,-0,-0,-0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "PZ90.02",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 1000,
+      "result": [
+        37.50000447146591,
+        55.50000310175025
+      ],
+      "sourceWkt": "GEOGCS[\u0022PZ90.02\u0022,DATUM[\u0022PZ90.02\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378136,298.257839303],TOWGS84[-0.36,0.08,0.18,-0,-0,-0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SK42",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 0,
+      "result": [
+        37.49813739068454,
+        55.50003657639459
+      ],
+      "sourceWkt": "GEOGCS[\u0022SK42\u0022,DATUM[\u0022SK42\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378245,298.3],TOWGS84[23.57,-140.95,-79.8,-0,0.35,0.79,-0.22]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SK42",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 1000,
+      "result": [
+        37.49813770285851,
+        55.50003655847989
+      ],
+      "sourceWkt": "GEOGCS[\u0022SK42\u0022,DATUM[\u0022SK42\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378245,298.3],TOWGS84[23.57,-140.95,-79.8,-0,0.35,0.79,-0.22]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SK95",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 0,
+      "result": [
+        37.49815721654107,
+        55.500053952235504
+      ],
+      "sourceWkt": "GEOGCS[\u0022SK95\u0022,DATUM[\u0022SK95\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378245,298.3],TOWGS84[24.47,-130.89,-81.56,-0,-0,0.13,-0.22]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SK95",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 1000,
+      "result": [
+        37.498157510408255,
+        55.50005394368677
+      ],
+      "sourceWkt": "GEOGCS[\u0022SK95\u0022,DATUM[\u0022SK95\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378245,298.3],TOWGS84[24.47,-130.89,-81.56,-0,-0,0.13,-0.22]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "WGS72",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 0,
+      "result": [
+        37.50015388892371,
+        55.5000246147441
+      ],
+      "sourceWkt": "GEOGCS[\u0022WGS72\u0022,DATUM[\u0022WGS72\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378135,298.26],TOWGS84[0,0,4.5,0,0,0.554,0.2263]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "WGS72",
+      "input": [
+        37.5,
+        55.5
+      ],
+      "height": 1000,
+      "result": [
+        37.50015388892371,
+        55.500024610791506
+      ],
+      "sourceWkt": "GEOGCS[\u0022WGS72\u0022,DATUM[\u0022WGS72\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378135,298.26],TOWGS84[0,0,4.5,0,0,0.554,0.2263]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "ETRS89",
+      "input": [
+        13.4,
+        52.52
+      ],
+      "height": 0,
+      "result": [
+        13.4,
+        52.52000003685553
+      ],
+      "sourceWkt": "GEOGCS[\u0022ETRS89\u0022,DATUM[\u0022ETRS89\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "ETRS89",
+      "input": [
+        13.4,
+        52.52
+      ],
+      "height": 1000,
+      "result": [
+        13.399999999999999,
+        52.5200000367453
+      ],
+      "sourceWkt": "GEOGCS[\u0022ETRS89\u0022,DATUM[\u0022ETRS89\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "ED50",
+      "input": [
+        2.35,
+        48.85
+      ],
+      "height": 0,
+      "result": [
+        2.348714454422857,
+        48.849085296724006
+      ],
+      "sourceWkt": "GEOGCS[\u0022ED50\u0022,DATUM[\u0022ED50\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378388,297],TOWGS84[-87,-98,-121,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "ED50",
+      "input": [
+        2.35,
+        48.85
+      ],
+      "height": 1000,
+      "result": [
+        2.348714655558342,
+        48.849085440146325
+      ],
+      "sourceWkt": "GEOGCS[\u0022ED50\u0022,DATUM[\u0022ED50\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378388,297],TOWGS84[-87,-98,-121,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NAD83",
+      "input": [
+        -75,
+        40
+      ],
+      "height": 0,
+      "result": [
+        -75,
+        40.000000039037495
+      ],
+      "sourceWkt": "GEOGCS[\u0022NAD83\u0022,DATUM[\u0022NAD83\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NAD83",
+      "input": [
+        -75,
+        40
+      ],
+      "height": 1000,
+      "result": [
+        -75,
+        40.000000038920774
+      ],
+      "sourceWkt": "GEOGCS[\u0022NAD83\u0022,DATUM[\u0022NAD83\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NAD27-CONUS",
+      "input": [
+        -75,
+        40
+      ],
+      "height": 0,
+      "result": [
+        -74.99960554734021,
+        40.000012062093035
+      ],
+      "sourceWkt": "GEOGCS[\u0022NAD27-CONUS\u0022,DATUM[\u0022NAD27-CONUS\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378206.4,294.9786982138982],TOWGS84[-8,160,176,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NAD27-CONUS",
+      "input": [
+        -75,
+        40
+      ],
+      "height": 1000,
+      "result": [
+        -74.9996056090898,
+        40.00001206008682
+      ],
+      "sourceWkt": "GEOGCS[\u0022NAD27-CONUS\u0022,DATUM[\u0022NAD27-CONUS\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378206.4,294.9786982138982],TOWGS84[-8,160,176,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "OSGB36",
+      "input": [
+        1.717921580645,
+        52.657570301933
+      ],
+      "height": 0,
+      "result": [
+        1.7160519829764938,
+        52.65797863685754
+      ],
+      "sourceWkt": "GEOGCS[\u0022OSGB36\u0022,DATUM[\u0022OSGB36\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377563.396,299.3249646],TOWGS84[446.448,-125.157,542.06,0.15,0.247,0.842,-20.489]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "OSGB36",
+      "input": [
+        1.717921580645,
+        52.657570301933
+      ],
+      "height": 1000,
+      "result": [
+        1.71605230305632,
+        52.657978562166036
+      ],
+      "sourceWkt": "GEOGCS[\u0022OSGB36\u0022,DATUM[\u0022OSGB36\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377563.396,299.3249646],TOWGS84[446.448,-125.157,542.06,0.15,0.247,0.842,-20.489]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "RGF93",
+      "input": [
+        2.35,
+        48.85
+      ],
+      "height": 0,
+      "result": [
+        2.35,
+        48.850000039846755
+      ],
+      "sourceWkt": "GEOGCS[\u0022RGF93\u0022,DATUM[\u0022RGF93\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "RGF93",
+      "input": [
+        2.35,
+        48.85
+      ],
+      "height": 1000,
+      "result": [
+        2.3500000000000005,
+        48.850000039727696
+      ],
+      "sourceWkt": "GEOGCS[\u0022RGF93\u0022,DATUM[\u0022RGF93\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "CH1903",
+      "input": [
+        7.43,
+        46.95
+      ],
+      "height": 0,
+      "result": [
+        7.429050603603346,
+        46.94867746585724
+      ],
+      "sourceWkt": "GEOGCS[\u0022CH1903\u0022,DATUM[\u0022CH1903\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377397.155,299.1528128],TOWGS84[674.374,15.056,405.346,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "CH1903",
+      "input": [
+        7.43,
+        46.95
+      ],
+      "height": 1000,
+      "result": [
+        7.429050752160664,
+        46.948677673342
+      ],
+      "sourceWkt": "GEOGCS[\u0022CH1903\u0022,DATUM[\u0022CH1903\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377397.155,299.1528128],TOWGS84[674.374,15.056,405.346,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "AGD66",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 0,
+      "result": [
+        151.2011469441417,
+        -33.85841778738614
+      ],
+      "sourceWkt": "GEOGCS[\u0022AGD66\u0022,DATUM[\u0022AGD66\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378160,298.25],TOWGS84[-133,-48,148,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "AGD66",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 1000,
+      "result": [
+        151.20114676453625,
+        -33.858418036217394
+      ],
+      "sourceWkt": "GEOGCS[\u0022AGD66\u0022,DATUM[\u0022AGD66\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378160,298.25],TOWGS84[-133,-48,148,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "AGD84",
+      "input": [
+        115.86,
+        -31.95
+      ],
+      "height": 0,
+      "result": [
+        115.86149683136225,
+        -31.948782242018197
+      ],
+      "sourceWkt": "GEOGCS[\u0022AGD84\u0022,DATUM[\u0022AGD84\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378160,298.25],TOWGS84[-134,-48,149,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "AGD84",
+      "input": [
+        115.86,
+        -31.95
+      ],
+      "height": 1000,
+      "result": [
+        115.86149659693895,
+        -31.948782433580387
+      ],
+      "sourceWkt": "GEOGCS[\u0022AGD84\u0022,DATUM[\u0022AGD84\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378160,298.25],TOWGS84[-134,-48,149,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "GDA94",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 0,
+      "result": [
+        151.2,
+        -33.86000003225026
+      ],
+      "sourceWkt": "GEOGCS[\u0022GDA94\u0022,DATUM[\u0022GDA94\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "GDA94",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 1000,
+      "result": [
+        151.2,
+        -33.860000032153515
+      ],
+      "sourceWkt": "GEOGCS[\u0022GDA94\u0022,DATUM[\u0022GDA94\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "GDA2020",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 0,
+      "result": [
+        151.2,
+        -33.86000003225026
+      ],
+      "sourceWkt": "GEOGCS[\u0022GDA2020\u0022,DATUM[\u0022GDA2020\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "GDA2020",
+      "input": [
+        151.2,
+        -33.86
+      ],
+      "height": 1000,
+      "result": [
+        151.2,
+        -33.860000032153515
+      ],
+      "sourceWkt": "GEOGCS[\u0022GDA2020\u0022,DATUM[\u0022GDA2020\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NZGD49",
+      "input": [
+        174.78,
+        -41.29
+      ],
+      "height": 0,
+      "result": [
+        174.78016415531866,
+        -41.2882877451462
+      ],
+      "sourceWkt": "GEOGCS[\u0022NZGD49\u0022,DATUM[\u0022NZGD49\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378388,297],TOWGS84[59.47,-5.04,187.44,0.47,-0.1,1.024,-4.5993]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NZGD49",
+      "input": [
+        174.78,
+        -41.29
+      ],
+      "height": 1000,
+      "result": [
+        174.7801641559274,
+        -41.28828801655474
+      ],
+      "sourceWkt": "GEOGCS[\u0022NZGD49\u0022,DATUM[\u0022NZGD49\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378388,297],TOWGS84[59.47,-5.04,187.44,0.47,-0.1,1.024,-4.5993]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NZGD2000",
+      "input": [
+        174.78,
+        -41.29
+      ],
+      "height": 0,
+      "result": [
+        174.78,
+        -41.290000039875444
+      ],
+      "sourceWkt": "GEOGCS[\u0022NZGD2000\u0022,DATUM[\u0022NZGD2000\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "NZGD2000",
+      "input": [
+        174.78,
+        -41.29
+      ],
+      "height": 1000,
+      "result": [
+        174.78,
+        -41.290000039756265
+      ],
+      "sourceWkt": "GEOGCS[\u0022NZGD2000\u0022,DATUM[\u0022NZGD2000\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "TOKYO",
+      "input": [
+        139.6917,
+        35.6895
+      ],
+      "height": 0,
+      "result": [
+        139.68848626164572,
+        35.6927636369204
+      ],
+      "sourceWkt": "GEOGCS[\u0022TOKYO\u0022,DATUM[\u0022TOKYO\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377397.155,299.1528128],TOWGS84[-148,507,685,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "TOKYO",
+      "input": [
+        139.6917,
+        35.6895
+      ],
+      "height": 1000,
+      "result": [
+        139.68848676487775,
+        35.692763123532664
+      ],
+      "sourceWkt": "GEOGCS[\u0022TOKYO\u0022,DATUM[\u0022TOKYO\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6377397.155,299.1528128],TOWGS84[-148,507,685,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "JGD2011",
+      "input": [
+        139.6917,
+        35.6895
+      ],
+      "height": 0,
+      "result": [
+        139.6917,
+        35.689500034693125
+      ],
+      "sourceWkt": "GEOGCS[\u0022JGD2011\u0022,DATUM[\u0022JGD2011\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "JGD2011",
+      "input": [
+        139.6917,
+        35.6895
+      ],
+      "height": 1000,
+      "result": [
+        139.6917,
+        35.68950003458918
+      ],
+      "sourceWkt": "GEOGCS[\u0022JGD2011\u0022,DATUM[\u0022JGD2011\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SIRGAS2000",
+      "input": [
+        -46.63,
+        -23.55
+      ],
+      "height": 0,
+      "result": [
+        -46.63000000000001,
+        -23.550000015718872
+      ],
+      "sourceWkt": "GEOGCS[\u0022SIRGAS2000\u0022,DATUM[\u0022SIRGAS2000\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    },
+    {
+      "id": "SIRGAS2000",
+      "input": [
+        -46.63,
+        -23.55
+      ],
+      "height": 1000,
+      "result": [
+        -46.63000000000001,
+        -23.550000015670957
+      ],
+      "sourceWkt": "GEOGCS[\u0022SIRGAS2000\u0022,DATUM[\u0022SIRGAS2000\u0022,SPHEROID[\u0022Source ellipsoid\u0022,6378137,298.257222101],TOWGS84[0,0,0,0,0,0,0]],PRIMEM[\u0022Greenwich\u0022,0],UNIT[\u0022degree\u0022,0.0174532925199433]]"
+    }
+  ]
+}
