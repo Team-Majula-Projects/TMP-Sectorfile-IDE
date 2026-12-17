@@ -745,7 +745,7 @@ internal static partial class Program
                 graphics.Clear(Color.Black); layer.Draw(graphics,bitmap.Size,new GeoPoint(65.3,57.2),16);
                 Check(bitmap.GetPixel(10,10).ToArgb() == Color.ForestGreen.ToArgb() && bitmap.GetPixel(4000,3000).ToArgb() == Color.ForestGreen.ToArgb(),"whole viewport rendered without holes");
             });
-            Run("Python-compatible snapping prefers vertices draft points and segments", () =>
+            Run("Map snapping prefers vertices, draft points and segments", () =>
             {
                 string path=Path.Combine(temp,"snap.geo"); File.WriteAllText(path,"55.5;37.5;55.5;37.6;APRON;\n");
                 var project=new SectorProject();var doc=project.Open(path);

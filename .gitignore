@@ -1,6 +1,5 @@
 **/bin/
 **/obj/
-**/__pycache__/
 .vs/
 artifacts/
 dist/

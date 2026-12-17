@@ -542,7 +542,6 @@
     "Save drawn geometry": "Сохранить нарисованный объект",
     "Add at least two vertices.": "Добавьте минимум две вершины.",
     "Some satellite tiles could not be loaded. Check your internet connection.": "Не удалось загрузить часть спутниковых снимков. Проверьте подключение к интернету.",
-    "Install Pillow to enable satellite editing: python -m pip install Pillow": "Для редактирования по спутниковым снимкам установите Pillow: python -m pip install Pillow",
     "Show vertices": "Показывать вершины",
     "Insert template": "Вставить шаблон",
     "Open full sector": "Открыть полный сектор",

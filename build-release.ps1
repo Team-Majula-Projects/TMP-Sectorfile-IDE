@@ -68,7 +68,20 @@ try {
 
     $setup = Join-Path $staging "$packageName-Setup.exe"
     $installer = Join-Path $PSScriptRoot 'packaging/TmpSectorEditor.nsi'
-    & $nsisPath /WX /INPUTCHARSET UTF8 "/DPACKAGE_VERSION=$Version" "/DAPP_EXE=$app" "/DSETUP_EXE=$setup" "/DNOTICES_FILE=$notices" $installer
+    $formats = Get-Content -LiteralPath (Join-Path $projectDirectory 'Resources/formats.json') -Raw | ConvertFrom-Json
+    $extensions = @($formats.extensions | Where-Object { $_ -ne '.txt' } | Sort-Object -Unique)
+    if (-not $extensions.Count -or ($extensions -notmatch '^\.[a-z0-9]+$')) {
+        throw 'Invalid sector file extensions in formats.json.'
+    }
+    $associationInclude = Join-Path $staging 'SectorExtensions.nsh'
+    @(
+        '!macro ForEachSectorExtension CALLBACK'
+        foreach ($extension in $extensions) {
+            '  !insertmacro ${{CALLBACK}} "{0}"' -f $extension
+        }
+        '!macroend'
+    ) | Set-Content -LiteralPath $associationInclude -Encoding ascii
+    & $nsisPath /WX /INPUTCHARSET UTF8 "/DPACKAGE_VERSION=$Version" "/DAPP_EXE=$app" "/DSETUP_EXE=$setup" "/DNOTICES_FILE=$notices" "/DASSOCIATION_INCLUDE=$associationInclude" $installer
     if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $setup)) { throw 'Installer build failed.' }
 
     New-Item -ItemType Directory -Force -Path $output | Out-Null
