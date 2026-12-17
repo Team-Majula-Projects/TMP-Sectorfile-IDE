@@ -3,7 +3,8 @@ Unicode true
 !include "x64.nsh"
 !include "WinVer.nsh"
 
-!define PRODUCT "TMP Sector Editor"
+!define PRODUCT "TMP Sectorfile IDE"
+!define PREVIOUS_PRODUCT "TMP Sector Editor"
 !define UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\TmpSectorEditor"
 
 Name "${PRODUCT}"
@@ -34,8 +35,8 @@ VIAddVersionKey "LegalCopyright" ""
 !insertmacro MUI_LANGUAGE "English"
 !insertmacro MUI_LANGUAGE "Russian"
 
-LangString UnsupportedWindows ${LANG_ENGLISH} "TMP Sector Editor requires 64-bit Windows 10 or later on an x64 PC."
-LangString UnsupportedWindows ${LANG_RUSSIAN} "Для TMP Sector Editor нужна 64-разрядная Windows 10 или новее на ПК с x64."
+LangString UnsupportedWindows ${LANG_ENGLISH} "${PRODUCT} requires 64-bit Windows 10 or later on an x64 PC."
+LangString UnsupportedWindows ${LANG_RUSSIAN} "Для ${PRODUCT} нужна 64-разрядная Windows 10 или новее на ПК с x64."
 
 Function .onInit
     ${IfNot} ${AtLeastWin10}
@@ -51,6 +52,10 @@ Section
     File /oname=ThirdPartyNotices.txt "${NOTICES_FILE}"
     WriteUninstaller "$INSTDIR\Uninstall.exe"
     CreateShortcut "$SMPROGRAMS\${PRODUCT}.lnk" "$INSTDIR\TmpSectorEditor.exe"
+    ReadRegStr $0 HKCU "${UNINSTALL_KEY}" "DisplayName"
+    ${If} $0 == "${PREVIOUS_PRODUCT}"
+        Delete "$SMPROGRAMS\${PREVIOUS_PRODUCT}.lnk"
+    ${EndIf}
     WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayName" "${PRODUCT}"
     WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayVersion" "${PACKAGE_VERSION}"
     WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayIcon" "$INSTDIR\TmpSectorEditor.exe"

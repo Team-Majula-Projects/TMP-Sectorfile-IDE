@@ -12,7 +12,7 @@ internal static partial class NativeDialogs
     [DllImport("user32.dll")] static extern bool EnumThreadWindows(uint thread,WindowCallback callback,nint parameter);
     sealed class PickerOwner : NativeWindow,IDisposable
     {
-        public PickerOwner(nint owner,Rectangle bounds) => CreateHandle(new CreateParams { Caption = "TMP Sector Editor picker owner",Parent = owner,X = bounds.X,Y = bounds.Y,Width = bounds.Width,Height = bounds.Height,Style = unchecked((int)0x80000000) /* WS_POPUP */ });
+        public PickerOwner(nint owner,Rectangle bounds) => CreateHandle(new CreateParams { Caption = Program.ProductName,Parent = owner,X = bounds.X,Y = bounds.Y,Width = bounds.Width,Height = bounds.Height,Style = unchecked((int)0x80000000) /* WS_POPUP */ });
         public void Dispose() => DestroyHandle();
     }
     // Shell/common dialogs run on their own STA with an invisible owned proxy.

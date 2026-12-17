@@ -180,7 +180,7 @@ public sealed partial class MainWindow
         Editor.SetEmptyMessage(selected ? "" : L.T("No file selected"));
         gutter.Visible = selected;
         if (!selected) { errorMarkers.Hide(); colorCompletion.Hide(); }
-        CaptionLabel.Text = selected ? (Current.Dirty ? "* " : "") + (Current.Path == null ? L.T("Untitled") : Path.GetFileName(Current.Path)) + " — TMP Sector Editor" : "TMP Sector Editor";
+        CaptionLabel.Text = selected ? (Current.Dirty ? "* " : "") + (Current.Path == null ? L.T("Untitled") : Path.GetFileName(Current.Path)) + " — " + Program.ProductName : Program.ProductName;
         foreach (var pair in documentTabs)
         {
             var tab = pair.Value; string label = pair.Key.Path == null ? L.T("Untitled") : Path.GetFileName(pair.Key.Path);

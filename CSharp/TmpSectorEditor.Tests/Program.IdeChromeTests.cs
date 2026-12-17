@@ -132,8 +132,11 @@ internal static partial class Program
             File.WriteAllText(first, "// first\n55;37;56;38;APRON;\n"); File.WriteAllText(second, "// second\n54;36;55;37;APRON;\n");
             using var main = new MainWindow(Path.Combine(folder,"settings.json")) { ShowInTaskbar = false, Opacity = 0 };
             main.Show();
+            var caption = (Label)typeof(DarkWindow).GetField("CaptionLabel",flags)!.GetValue(main)!;
+            Check(main.Text == "TMP Sectorfile IDE" && caption.Text == main.Text,"desktop and editor titles use the new product name");
             Check(main.Editor.EmptyMessage == main.L.T("No file selected") && main.Editor.Text.Length == 0,"startup message is displayed without adding it to document text");
             main.OpenFile(first); Check(main.Editor.EmptyMessage.Length == 0,"opening a file hides the empty state"); var firstDoc = main.Current; main.Editor.Select(4,3);
+            Check(caption.Text == "first.geo — TMP Sectorfile IDE","opening a file retains the product name in the caption");
             main.OpenFile(second); var secondDoc = main.Current;
             var tabs = (Panel)typeof(MainWindow).GetField("editorTabs",flags)!.GetValue(main)!;
             Check(tabs.Controls.Count == 2, "empty initial tab replaced with real files");
@@ -198,7 +201,7 @@ internal static partial class Program
         File.WriteAllText(Path.Combine(folder,"Include","Stands.gts"),"A1;UUEE;55.499;37.497;\n");
         var center = new GeoPoint(37.5,55.5);
         File.WriteAllText(tfl,Geometry.WrapObject(Geometry.Serialize(Figures.Rectangle(center,90,1600,25),true,"RUNWAY")) + Geometry.WrapObject(Geometry.Serialize(Figures.Rectangle(new(37.497,55.499),250,260,25),true,"APRON")));
-        string lines = "// Ground layout · TMP Sector Editor\n// Coordinates are WGS-84. Distances are in metres.\n\n" +
+        string lines = "// Ground layout · TMP Sectorfile IDE\n// Coordinates are WGS-84. Distances are in metres.\n\n" +
             "// Taxiway centreline\n" + Geometry.Serialize([new(37.496,55.498),new(37.498,55.499),new(37.501,55.502),new(37.504,55.504)],false,"TAXI_CENTER") +
             "\n// Runway centreline\n" + Geometry.Serialize([new(37.494,55.494),new(37.506,55.506)],false,"#9DA0A8") +
             "\n// Apron boundary\n" + Geometry.Serialize(Figures.Rectangle(new(37.497,55.499),250,260,25),false,"#6AAB73",true) +

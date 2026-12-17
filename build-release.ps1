@@ -17,7 +17,7 @@ if (-not (Test-Path -LiteralPath $nsisLicense)) {
 
 $projectDirectory = Join-Path $PSScriptRoot 'CSharp/TmpSectorEditor'
 $project = Join-Path $projectDirectory 'TmpSectorEditor.csproj'
-$packageName = "TMP-Sector-Editor-$Version-win-x64"
+$packageName = "TMP-Sectorfile-IDE-$Version-win-x64"
 $output = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
 $temporaryRoot = [IO.Path]::GetFullPath([IO.Path]::GetTempPath())
 $staging = Join-Path $temporaryRoot ("tmp-sector-build-" + [Guid]::NewGuid().ToString('N'))
@@ -49,7 +49,7 @@ try {
 
     $notices = Join-Path $staging 'ThirdPartyNotices.txt'
     @(
-        'TMP Sector Editor — Third-party notices'
+        'TMP Sectorfile IDE — Third-party notices'
         ''
         ".NET Runtime $runtimeVersion and Microsoft.Data.Sqlite"
         (Get-Content -LiteralPath (Join-Path $runtimeRoot 'LICENSE.TXT') -Raw)

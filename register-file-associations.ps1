@@ -9,6 +9,8 @@ $formats = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'CSharp\TmpSectorEd
 $extensions = @($formats.extensions | Where-Object { $_ -ne '.txt' } | Sort-Object -Unique)
 $classes = [Microsoft.Win32.Registry]::CurrentUser.CreateSubKey('Software\Classes')
 $progId = 'TMP.SectorEditor.SectorFile'
+$productName = 'TMP Sectorfile IDE'
+$capabilities = 'Software\TMP\SectorEditor\Capabilities'
 $backupPath = Join-Path $PSScriptRoot ('file-associations-backup-' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff') + '.json')
 $backup = foreach ($extension in $extensions) {
     $key = $classes.OpenSubKey($extension)
@@ -26,9 +28,13 @@ try {
     Set-RegistryValue "Software\Classes\$progId" '' 'TMP / Aurora sector file'
     Set-RegistryValue "Software\Classes\$progId\DefaultIcon" '' ('"' + $editorPath + '",0')
     Set-RegistryValue "Software\Classes\$progId\shell\open\command" '' ('"' + $editorPath + '" "%1"')
-    Set-RegistryValue 'Software\TMP\SectorEditor\Capabilities' 'ApplicationName' 'TMP Sector Editor'
-    Set-RegistryValue 'Software\TMP\SectorEditor\Capabilities' 'ApplicationDescription' 'TMP / Aurora sector file editor'
-    Set-RegistryValue 'Software\RegisteredApplications' 'TMP Sector Editor' 'Software\TMP\SectorEditor\Capabilities'
+    Set-RegistryValue $capabilities 'ApplicationName' $productName
+    Set-RegistryValue $capabilities 'ApplicationDescription' 'IVAO Aurora sector file editor'
+    $applications = [Microsoft.Win32.Registry]::CurrentUser.CreateSubKey('Software\RegisteredApplications')
+    try {
+        $applications.SetValue($productName,$capabilities,[Microsoft.Win32.RegistryValueKind]::String)
+        if ($applications.GetValue('TMP Sector Editor') -eq $capabilities) { $applications.DeleteValue('TMP Sector Editor',$false) }
+    } finally { $applications.Dispose() }
     $overrides = @()
     foreach ($extension in $extensions) {
         Set-RegistryValue "Software\Classes\$extension" '' $progId

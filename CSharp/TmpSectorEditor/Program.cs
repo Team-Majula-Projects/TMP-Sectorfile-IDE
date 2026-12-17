@@ -1,3 +1,4 @@
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
 
@@ -5,6 +6,8 @@ namespace TmpSectorEditor;
 
 internal static class Program
 {
+    internal static string ProductName { get; } = typeof(Program).Assembly.GetCustomAttribute<AssemblyProductAttribute>()!.Product;
+
     [DllImport("shell32.dll", CharSet = CharSet.Unicode)]
     private static extern int SetCurrentProcessExplicitAppUserModelID(string appId);
 
@@ -19,7 +22,7 @@ internal static class Program
         Application.ThreadException += (_, e) =>
         {
             if (smoke) { File.WriteAllText(args[1] + ".error", e.Exception.ToString()); Environment.ExitCode = 1; Application.Exit(); }
-            else MessageBox.Show(e.Exception.Message, "TMP Sector Editor", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            else MessageBox.Show(e.Exception.Message, ProductName, MessageBoxButtons.OK, MessageBoxIcon.Error);
         };
         using var main = new MainWindow();
         using var timer = new System.Windows.Forms.Timer { Interval = 500 };

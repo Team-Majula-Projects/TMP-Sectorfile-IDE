@@ -59,7 +59,7 @@ public sealed partial class MainWindow : DarkWindow
 
     public MainWindow(string? settingsPath = null)
     {
-        Preferences = new(settingsPath); L = new(Preferences); Text = "TMP Sector Editor"; Size = new(1440, 900); MinimumSize = new(850, 500); StartPosition = FormStartPosition.CenterScreen;
+        Preferences = new(settingsPath); L = new(Preferences); Text = Program.ProductName; Size = new(1440, 900); MinimumSize = new(850, 500); StartPosition = FormStartPosition.CenterScreen;
         if (Preferences.ColorSchemePath is {} scheme && File.Exists(scheme)) try { Project.ApplyScheme(scheme); } catch (Exception ex) when(ex is IOException or UnauthorizedAccessException) { }
         CaptionLabel.TextAlign = ContentAlignment.MiddleCenter; CaptionLabel.Padding = new Padding(34, 0, 0, 0); var brand = new PictureBox { Width = 20, Height = 20, Location = new(9, 7), SizeMode = PictureBoxSizeMode.Zoom, BackColor = Caption.BackColor, Image = Icon?.ToBitmap() }; CaptionLabel.Controls.Add(brand);
         var maximize = new ChromeButton { WindowStateIcon = true, Dock = DockStyle.Right, Width = 36, FlatStyle = FlatStyle.Flat, BackColor = Caption.BackColor, ForeColor = Theme.Text }; maximize.FlatAppearance.BorderSize = 0; maximize.Click += (_, _) => WindowState = WindowState == FormWindowState.Maximized ? FormWindowState.Normal : FormWindowState.Maximized;
